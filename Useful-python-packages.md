@@ -4,4 +4,4 @@
 
 [`cython`](http://cython.org/), C bindings for python
 
-[`networkx`](https://networkx.github.io/), "package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks", maybe useful for modelling the VLMCs.
+[`networkx`](https://networkx.github.io/), "package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks", maybe useful for the graph based clustering algorithms.
