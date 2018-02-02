@@ -6,7 +6,17 @@ Their distance definition is metric, but it is still based on statistical tests 
 
 Instead of a standard HMM, they combine the emission and transition matrix into one, giving them a Markov chain-like structure.  This is closer to a VLMC than a normal HMM, which could be good for us.  The cite a source saying their model is equivalent to a standard HMM in expressiveness.
 
+
 ## A new distance measure for hidden Markov models, Zeng et. al 2010
 Their distance definition is an integral calculated over the HMM's stationary cumulative distribution (SCD).  In order to examine this, we'll need to find what the SCD would represent (only ACGT-content?) for a VLMC and how to calculate it.
 
 If the SCD depends on some generated sequence from a model, the calculation is probably too expensive to be used in clustering.
+
+
+## Measuring HMM Similarity with the Bayes Probability of Error and its Application to Online Handwriting Recognition, Bahlmann et. al 2001
+They measure the Bayes probability of error, which corresponds to the overlaps between two pdfs, and extend this to measure the overlap between a path through two HMMs.  They define their distance as "a measure of the area outside the overlap", taking `1 - 2 * Probability of error`. The probability of error is measured between each point (what we believe to be states) in the HMMs.  They use the distance to find an optimal path, which then allows them to get a measure of the distance between two HMMs.
+
+## Learning Pullback HMM Distances, Cuzzolin et. al 2014
+A very math-heavy paper about Reimann manifolds and automorphisms.  They define a base distance (which might be useful to have a look at and compare to log-likelihood) and present what seems to be an ML approach to finding an optimal "pullback"-distance function, using 5-fold cross-validation on a training set.  They are learning the optimal automorphism by sampling the parameter space of some sort of mapping (between the models?).
+
+
