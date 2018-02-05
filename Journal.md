@@ -1,6 +1,18 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week three
+Implemented parameter sampling and log-likelihood distance functions, first in python and then in cython. Created a test script which outputs all of the compared signatures, how close they are, and which families/genus they belong to.  
+
+Read papers about HMMs, trying to find ideas for a distance function for VLMCs.  Will start implementing some of the ideas this week, primarily from Lu et. al 2013.  
+
+### For week four
+* Implement Lu et. al 2013 distance function (or variant thereof).
+* Depending on the result of Lu et. al 2013 distance, implement a clustering procedure.
+* Continue research on existing distance functions.
+* Maybe implement the VLMCs as automatas as well as trees (may increase performance slightly).
+* Write down the distance functions in the report.
+
 ## Week two
 Almost finished the planning report (submitted on Monday of week three, as we felt there were some small things we wanted to improve).
 
