@@ -1,5 +1,19 @@
 # Notes from meetings
 
+## 2018-02-07. Present: Alexander, Joel, and Erik
+* Speed of distance function: Not crucially extremely fast, but should be able to cluster 100-1000 shouldn't take two weeks.  So the overall speed is more important than the distance function itself.
+* Regarding higher-order Markov chains that are used instead of VLMC:  This is surprising, and not consistent with Devdatt's work.  Should ask Martin about the concrete experiment.  Maybe because of the low order.
+* Can an HMM represent a VLMC:  In principle, yes, but maybe the number of states will be exponential.
+* Keep in mind that the underlying data aren't stationary by definition, the sequences are transient.  So difficult to reason about stationary distributions.
+* There doesn't have to be only one good distance function, can have a rough, but fast one, and a more accurate slow one, certainly for production.
+* Maybe transform VLMC into higher-order Markov chain, if their distance is easier to compute. Unclear what, exactly the transformation would be. 
+* Request more signatures, would like set of at least low-hundreds. Would be good to test speed on 10/100/1000 to get an idea of the growth in computation time.
+* Regarding verification of the clustering:  Tree of life correlation, may not necessarily always correspond to the observed clusters. 
+* Implement single-link clustering. 
+* For random graphs, there is a phase transition of clusters of size O(log n) to O(n).
+* There is another way to generate genomic signatures (Fast and Adaptive Variable Order Markov Chain Construction).
+* The training sequences have a limited representation, so good idea still to generate sequences.
+
 ## 2018-01-23. Present: Alexander, Joel, and Erik
 Regarding the planning report:
 * Risks: if something doesn't work (no good distance function is found), what to do in that case etc.
