@@ -1,6 +1,15 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week four
+Implemented a clustering procedure using the log-likelihood function.  Start implementing the statistical metric space distance from Lu et. al 2013.  Had a meeting with Alexander about distance functions.  Started writing down the distance functions in the report.  
+
+### For week five
+* Finishing implementing Lu et. al 2013.
+* Evaluate clustering with ^.
+* Email Martin and Peter about a larger data-set, and preliminary results of the graph clustering.
+* Continue thinking about other ways to measure distance. Lower-bound etc.
+
 ## Week three
 Implemented parameter sampling and log-likelihood distance functions, first in python and then in cython. Created a test script which outputs all of the compared signatures, how close they are, and which families/genus they belong to.  
 
