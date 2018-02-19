@@ -1,6 +1,21 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week five
+Continued with the implementation of Lu et. al 2013, it is not quite finished yet.  It does not seem to be working as well as we hoped, although more evaluation is needed.
+
+Examined transient distributions, i.e., how the ACGT-content within some window size, N, change over the sequence.  It seems to fluctuate over the generated sequences without converging to any value, although the variance around the mean was very small.
+
+We examined the correlation between the negative log-likelihood distance (NLL) and the difference in ACGT-content.  It seems to be that the VLMCs that differ with respect to the NLL distance also differed in ACGT-content.
+
+We also started looking more into how Dalevi et. al generates VLMCs from sequences.  We used their classifier to generate VLMCs, instead of simple higher order Markov chains, as genomic signatures.  The resulting VLMCs where either very small in size, around 6 or so nodes in the tree, or they became very large and did not have enough training data to produce reasonable probabilities for the leaves of longer contexts.
+
+### For week six
+* Go over, and work with the report
+* Finishing implementing Lu et. al 2013.
+* Evaluate clustering with ^.
+* Look into "fast and adaptive variable order markov construction", another software for generating VLMCs from data.
+
 ## Week four
 Implemented a clustering procedure using the log-likelihood function.  Start implementing the statistical metric space distance from Lu et. al 2013.  Had a meeting with Alexander about distance functions.  Started writing down the distance functions in the report.  
 
