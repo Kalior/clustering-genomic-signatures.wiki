@@ -1,6 +1,22 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week six
+Continued working on the report.  Worked on Lu et al.  Went to first writing seminar.
+
+Tried a couple of distance function ideas which didn't work out, such as scaling away parameters and using NLL as equality test.  Tried out a new form of distance calculation which estimates a VLMC and then uses the Frobenius norm to calculate the distance between the original VLMC and the estimated one.  
+
+Gathered and evaluated how the implemented methods work for a larger dataset.
+
+Read up on how other methods which cluster DNA sequences work.  How they cluster, and how they calculate their distances between sequences. 
+
+### For week seven
+* Go over, and work with the report
+* Finishing implementing Lu et al. 2013.
+* Evaluate clustering with ^.
+* Look into "fast and adaptive variable order Markov construction", another software for generating VLMCs from data.
+* Continue experimenting with different distance function ideas and VLMC depth/order/generation.
+
 ## Week five
 Continued with the implementation of Lu et. al 2013, it is not quite finished yet.  It does not seem to be working as well as we hoped, although more evaluation is needed.
 
