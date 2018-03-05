@@ -1,6 +1,19 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week seven
+Continued working on the report.
+* Looked for "fast and adaptive variable order markov construction", the other software for generating vlmcs, it seems like it is taken down from the internet.
+* Implemented a genetic algorithm to be used for estimating different weights for each context and/or transition.  These weights can e.g. be used when calculating the frobenius norm.
+* Defined two different metrics that can be used to evaluate how well a distance function or a clustering method performs.
+* We do not believe that Lua et. al 2013 will work very well at the moment since we are quite sure you have to weight the different contexts in some way.  We will therefore not be focusing on that algorithm right now.
+
+### For week eight
+
+* Try estimating weights for all transitions instead of context-specific weights.
+* Continue writing report.
+* Explore/think about other techniques or methods for calculating the distance.
+
 ## Week six
 Continued working on the report.  Worked on Lu et al.  Went to first writing seminar.
 
