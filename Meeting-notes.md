@@ -1,5 +1,15 @@
 # Notes from meetings
 
+## 2018-03-05. Present: Alexander, Joel, and Erik
+* Deadline for Half-time report: 23/3 10:00. Hold a short presentation, and have a decent report. Invite  Martin and Peter as well.  Can deliver report to Alexander by end of next week.
+* Tune the parameters in the VLMC generation so that we can actually use the variable order nature.  Figure out what works well empirically, and then try to find a more scientific motivation.  Maybe an order of 7-8 would be good for the VLMCs.
+* In the estimation procedure and NLL calculation, measure the estimation error rate of different sequence lengths.
+* Instead of estimating the VLMC, find another way of translating between two VLMCs, go from the lower order and up, or the higher order and down.  (E.g. possible to go from MC to i.i.d model).
+* The Bioinformatics paper is used for the estimation of the VLMCs, Devdatt believes. 
+* Discuss that every part of the VLMC not being equally important with Martin and Peter. 
+* Can look at Martin's presentation regarding which biology to present.
+
+
 ## 2018-02-07. Present: Alexander, Joel, and Erik
 * Speed of distance function: Not crucially extremely fast, but should be able to cluster 100-1000 shouldn't take two weeks.  So the overall speed is more important than the distance function itself.
 * Regarding higher-order Markov chains that are used instead of VLMC:  This is surprising, and not consistent with Devdatt's work.  Should ask Martin about the concrete experiment.  Maybe because of the low order.
