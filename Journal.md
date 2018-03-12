@@ -1,6 +1,20 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the week.
 
+## Week eight
+* Confirmed that the code for "fast and adaptive variable order markov construction" is unavailable.
+* Fixed bugs in Daniel's VLMC generation code, and removed one early return statement.
+* Worked on more graph-based clustering techniques.
+* Figure out ways to calculate the frobenius norm with variable order markov chains (intersection of contexts or union of contexts).
+* Extend the length of contexts in the variable order markov chains.
+
+### For week 9
+* Finish a draft of the report.
+* Establish a test suite/case for Daniel's vlmc generation.
+* K-Means.
+* Work on Daniel's VLMC generation process, and create better VLMCs.
+
+
 ## Week seven
 Continued working on the report.
 * Looked for "fast and adaptive variable order markov construction", the other software for generating vlmcs, it seems like it is taken down from the internet.
