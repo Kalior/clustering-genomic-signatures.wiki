@@ -1,5 +1,11 @@
 # Notes from meetings
 
+## 2018-03-12. Present: Alexander, Joel, and Erik
+* Establish a test suite/test case for the VLMC generation code.
+* When it has been established how well the VLMC generation works, generate even larger models to check if this can increase the accuracy.
+* The other variable order Markov chain structure isn't available anywhere.
+* With VLMCs, may need slightly more parameters than with a fixed-order Markov chain. 
+
 ## 2018-03-05. Present: Alexander, Joel, and Erik
 * Deadline for Half-time report: 23/3 10:00. Hold a short presentation, and have a decent report. Invite  Martin and Peter as well.  Can deliver report to Alexander by end of next week.
 * Tune the parameters in the VLMC generation so that we can actually use the variable order nature.  Figure out what works well empirically, and then try to find a more scientific motivation.  Maybe an order of 7-8 would be good for the VLMCs.
