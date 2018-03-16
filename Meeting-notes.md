@@ -1,4 +1,11 @@
 # Notes from meetings
+## 2018-03-16. Present: Peter, Alexander, Joel, and Erik
+* Concerns were raised regarding the fact that we currently use the whole genome sequence to generate the VLMCs, we should consider splitting the sequences into two parts to make sure the genomic signatures matches other signatures not because of sequence homology, but because of other patterns/features/motifs that are captured in all parts of the DNA sequence.  However, it might be difficult to not have biases towards homology since the viruses might have duplications or transformations from each other.
+* We should check if the clusterings are stable.  We can do this by sampling subsets of the data and see if the algorithms produce similar clusterings every time.
+* Our work might provide more proof that the genomic signatures are highly species specific. Even if the clustering does not provide us with clusters which only include e.g. viruses within the same family, it will still provide interesting data from which new questions can be asked: why do these species cluster together?  Do they share host species?  Is there anything else we know that relates them in some way?
+* When clustering, there might be data points that we should remove because they affect the clustering procedure in some bad manner.  How this should be done remains a question.
+* When measuring distance, also consider the homology of the sequences as a metric, together with the distance function and the GC-content.
+* Post-analyse the resulting clustering based on sequence homology.
 
 ## 2018-03-12. Present: Alexander, Joel, and Erik
 * Establish a test suite/test case for the VLMC generation code.
