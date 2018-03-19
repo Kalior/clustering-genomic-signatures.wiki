@@ -1,5 +1,22 @@
 # Journal
-This page contains a weekly journal, summarising what we have done throughout the week.
+This page contains a weekly journal, summarising what we have done throughout the weeks.
+
+## Week nine
+Prepared a draft of the halftime report.
+
+Implemented some tests for Daniel's classifier code.  In order to verify that it generates VLMCs corresponding to how we expect it to.  Also raised some questions about overfitting to the sequences.
+
+Implemented a K-Means approach to the clustering, which seems to work fairly well.
+
+Had a meeting with Peter and Alexander about the VLMC generation process, sequence homology, and how to deal with the problem of comparing species within the same family with large gc-content difference.
+
+
+### For week ten
+* Prepare half-time report/presentation
+* Evaluate how sequence homology affects our results, and the clustering.
+* Projection-distance function.
+* Continue to try to fix a model without overfitting.
+
 
 ## Week eight
 Confirmed that the code for "fast and adaptive variable order markov construction" is unavailable.
