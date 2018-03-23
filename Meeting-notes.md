@@ -1,4 +1,13 @@
 # Notes from meetings
+## 2018-03-23. Halftime meeting. Present: Alexander, Peter, Devdatt, Joel, and Erik
+* Box plot with the GC-content with some bin-size.  Include the taxonomy in a clever way as well.
+* Tune the learning of the VLMCs in some way and make the models more comparable.
+* Figure out some way of working with the union of the states in the Frobenius calculation.
+* Work with other clusterings, maybe top-down, and influence the cluster sizes.
+* Try to do something with an even larger data-set, ask Martin or something from NCBI.
+* Analyse what might be captured in the clusters and by the distances above GC-content.
+* Focus on finishing the structure and contents of the early parts of the report.
+
 ## 2018-03-16. Present: Peter, Alexander, Joel, and Erik
 * Concerns were raised regarding the fact that we currently use the whole genome sequence to generate the VLMCs, we should consider splitting the sequences into two parts to make sure the genomic signatures matches other signatures not because of sequence homology, but because of other patterns/features/motifs that are captured in all parts of the DNA sequence.  However, it might be difficult to not have biases towards homology since the viruses might have duplications or transformations from each other.
 * We should check if the clusterings are stable.  We can do this by sampling subsets of the data and see if the algorithms produce similar clusterings every time.
