@@ -1,6 +1,20 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week ten
+Held a halftime presentation for Alexander, Devdatt, and Peter. Prepared visualisations of the VLMCs, distance calculation, and clustering results. Also plotted the GC-difference vs the distance.
+
+Pushed our changes to Daniel's VLMC generation code to a fork of his GitHub repository.  Also ran clang-format on that entire project.
+
+Verified that most of the results remain the same (using the Frobenius-based distance) if we do a similar test to what Martin did (divide sequence into two parts, one 70% long, the other 30% long).
+
+Investigate how to compute a metric on the clustering based on sequence homology. (Not implemented yet).
+
+### For week eleven
+* Report-wise, work primarily on the first part of the report.
+* Figure out a way of using the union of the states in the Frobenius-based distance.
+* Figure out how to properly select the parameters of the VLMC models.
+
 ## Week nine
 Prepared a draft of the halftime report.
 
@@ -29,7 +43,7 @@ Figure out ways to calculate the frobenius norm with variable order markov chain
 
 Extend the length of contexts in the variable order markov chains.
 
-### For week 9
+### For week nine
 * Finish a draft of the report.
 * Establish a test suite/case for Daniel's vlmc generation.
 * K-Means.
