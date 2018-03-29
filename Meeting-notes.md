@@ -1,4 +1,16 @@
 # Notes from meetings
+## 2018-03-29. Present: Alexander, Joel, and Erik
+* Regenerate VLMCs, plot the distance for increasing sequence lengths used in the regeneration process.
+* Plot sequence length vs difference in structure and distance.
+* Maybe instead of regenerating with a long sequence, regenerate with several sequences.
+* Add a flag for the changes introduced which counts the number of parameters differently in the classifier.
+* Clever way of generating sequence homology/genome comparisons.  Should ask Peter/Martin what constitutes genome homology.  Maybe use the percentage of shared proteins.  
+* Plot the cumulative captured percent/genus instead of the individual percentage in each box.
+* Make artificial models, and try to figure out what is or isn't captured in the intersection/union distance calculations.
+* Calculate the probability vectors of every word (for instance 10 long), and calculate the relative entropy between them and compare to union/intersection calculations.
+* Investigate what sort of states are pruned, and what results the distance function gives with/without them.
+
+
 ## 2018-03-23. Halftime meeting. Present: Alexander, Peter, Devdatt, Joel, and Erik
 * Box plot with the GC-content with some bin-size.  Include the taxonomy in a clever way as well.
 * Tune the learning of the VLMCs in some way and make the models more comparable.
