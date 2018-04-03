@@ -1,6 +1,14 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week eleven
+Worked a lot on the introduction of the report. Came up with, and tried out, some ideas regarding the union of the Frobenius/RMSD calculation.  Made no significant progress with this.  Created more sophisticated tests which re-generates the VLMCs with increasing sequence length, and measures the Frobenius/RMSD.  Created a distance based on the Kullback-Leibler divergence of a  fixed-length sequence distribution (for instance every word up to order 10).  It has about the same values (percent genus/family) as Frobenius/RMSD.  
+
+### For week twelve
+* Construct examples for VLMCs where the intersection/union does/doesn't work well.
+* Work on report-related things.
+* Clustering metrics.
+
 ## Week ten
 Held a halftime presentation for Alexander, Devdatt, and Peter. Prepared visualisations of the VLMCs, distance calculation, and clustering results. Also plotted the GC-difference vs the distance.
 
