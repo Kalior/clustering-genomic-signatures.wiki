@@ -9,6 +9,7 @@ Constructed a couple of artificial examples where a distance using the intersect
 * Find trained models where the intersection fails to capture some aspect of the data.
 * Focus some more on the report.
 * Clustering metrics. 
+* Change so the classifier generates number of parameters as the number of free parameters.
 
 
 ## Week eleven
