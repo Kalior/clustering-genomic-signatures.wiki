@@ -1,6 +1,16 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week twelve
+Constructed a couple of artificial examples where a distance using the intersection of states doesn't work.  However, training a model on a sequence generated from such models give models where the intersection of the states works about as well as the union of the original states.  Implemented the silhouette metric for clustering.  
+
+### For week thirteen
+* Differences between models for the same species with different numbers of parameters. 
+* Find trained models where the intersection fails to capture some aspect of the data.
+* Focus some more on the report.
+* Clustering metrics. 
+
+
 ## Week eleven
 Worked a lot on the introduction of the report. Came up with, and tried out, some ideas regarding the union of the Frobenius/RMSD calculation.  Made no significant progress with this.  Created more sophisticated tests which re-generates the VLMCs with increasing sequence length, and measures the Frobenius/RMSD.  Created a distance based on the Kullback-Leibler divergence of a  fixed-length sequence distribution (for instance every word up to order 10).  It has about the same values (percent genus/family) as Frobenius/RMSD.  
 
