@@ -1,4 +1,14 @@
 # Notes from meetings
+## 2018-04-10. Present: Martin, Joel, and Erik
+* The cordon pair bias is a good benchmark for comparison between genomes.
+* Try to marginalise for GC-content, show some result on what is important above GC-content.
+* Would be good to not have to choose the number of clusters, but how? Produce metric results on how well the vlmcs cluster with different number of clusters.
+* GenBank - get genomes for plants, bacteria, viruses, eukaryotes and cluster, maybe 100 of each.
+* Remove virus species with multiple hosts, herpes are a good candidate of viruses which usually only have a single host.  Bacteria from GenBank.
+* Check the baltimore types, genome length and more metadata about the viruses which cluster together.
+* Do something about homology. 
+* Email Martin (and Peter) about presentation when the date is set.
+
 ## 2018-03-29. Present: Alexander, Joel, and Erik
 * Regenerate VLMCs, plot the distance for increasing sequence lengths used in the regeneration process.
 * Plot sequence length vs difference in structure and distance.
