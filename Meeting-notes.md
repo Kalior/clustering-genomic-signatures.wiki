@@ -1,8 +1,9 @@
 # Notes from meetings
-## 2018-04-10. Present: Alexander, John, Joel, and Erik
+## 2018-04-13. Present: Alexander, John, Joel, and Erik
 * It seems hard or impossible to _filter out_ GC-content when comparing the vlmcs.
 * Alexander said that Martin have created some sort of tree of life-image using the genomic signatures. How was this done?
 * Build tree of life with hierarchical clustering, check UPGMA.
+* We discussed if the wobbly neuclotides could account for differences in GC-content. Can test this by ignoring every third bp and see if GC-content changes a lot.
 ## 2018-04-10. Present: Martin, Joel, and Erik
 * The cordon pair bias is a good benchmark for comparison between genomes.
 * Try to marginalise for GC-content, show some result on what is important above GC-content.
