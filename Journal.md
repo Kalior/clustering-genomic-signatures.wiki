@@ -1,6 +1,17 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week thirteen
+Changed Daniels classifier to be able to use the number of free parameters as _parameters_ instead of using the number of terminal nodes.  Extracted a class for calculating different clustering metrics.  We plotted the distance between models with a different number of parameters trained on the same data.  It is clear that the number of parameters used for each model affects the distance calculation.  However, it is still unclear what the number of parameters should be based on.  We collected genomic sequences of 100 bacteria and 100 plants to test our current clustering implementation.
+
+### For week fourteen
+* Run our clustering procedure on a set of plants, bacteria and viruses to see if each group cluster together
+* Write some on the report
+* Plot metrics vs number of clusters for a given data set
+* Analyze the clustering with respects to original sequence length, Baltimore type, and more?
+* Examine how slidesort, uclust and dnaclust performs on our sequences
+
+
 ## Week twelve
 Constructed a couple of artificial examples where a distance using the intersection of states doesn't work.  However, training a model on a sequence generated from such models give models where the intersection of the states works about as well as the union of the original states.  Implemented the silhouette metric for clustering.  
 
