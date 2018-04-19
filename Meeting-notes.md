@@ -1,4 +1,11 @@
 # Notes from meetings
+## 2018-04-19. Present: Alexander, Joel, and Erik
+* Report. Send chapters at a time and TOC for feedback on structure.
+* Talked about the examples, how it is difficult to find real data where the intersection is _very_ different from the union.  Changes in high orders always reflect down into lower orders, and states which have different probabilities are more likely to be captured in the trained model.
+* Work on tree building, more robust than doing something with different radiuses for different clusters.
+* Double check the data, and models for plants.  Seems like there could be something weird. If not, email Peter/Martin about this occurrence.
+* Plot the distance to closest other VLMC as the function of length.
+
 ## 2018-04-13. Present: Alexander, John, Joel, and Erik
 * It seems hard or impossible to _filter out_ GC-content when comparing the vlmcs.
 * Alexander said that Martin have created some sort of tree of life-image using the genomic signatures. How was this done?
