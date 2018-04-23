@@ -1,6 +1,18 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week fourteen
+We plotted our metrics against different number of clusters k, we can see that our metrics seems to increase fast at roughly k = #families in the data set.  The silouette remains pretty low, which means that the different clusters are very close to each other, which makes clustering hard in general.
+We looked at clustering bacteria, plants, and viruses.  Viruses and bacteria clustered decent but far from perfect.  Plant genomes seems to be too long for us to handle, each chromosome 7-50 millions bps.  We have not succeeded in creating models of sequences that long yet.
+We had similar problems when trying programs that cluster sequences.  Tested usearch, which has algorithms similar to dnaclust, but the program crashed after several hours.
+We also examined how the different baltimore types clustered
+
+### For week fifteen
+* Report
+* For each signature, find the closest signature and examine the difference between these signatures' sequence length
+* Still want output from dnaclust, uclust, and slidesort
+* Maybe examine another clustering method, Neighbour joining
+
 ## Week thirteen
 Changed Daniels classifier to be able to use the number of free parameters as _parameters_ instead of using the number of terminal nodes.  Extracted a class for calculating different clustering metrics.  We plotted the distance between models with a different number of parameters trained on the same data.  It is clear that the number of parameters used for each model affects the distance calculation.  However, it is still unclear what the number of parameters should be based on.  We collected genomic sequences of 100 bacteria and 100 plants to test our current clustering implementation.
 
