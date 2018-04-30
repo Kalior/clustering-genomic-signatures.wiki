@@ -1,6 +1,15 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks.
 
+## Week fifteen
+We added sequence length to the distance plots, in order to verify that the distance calculations aren't biased towards sequence length.  Implemented a new distance function for VLMCs, published in a paper 2017, which behaves worse than both our distance functions unless a constant is tuned towards only counting the intersection of states, at which point it behaves about as well as our distance function.  Implemented a much faster version of the average-clustering, taking the clustering time down from 90s to 1s for the larger dataset.  Extracted the dendrogram of the average-link clustering, which doesn't exactly match the phylogenetic tree, but most connections are made between data points and clusters which belong to the same family.  
+
+### For week sixteen
+* Primarily report, writing seminar 2 on Friday.
+* dnaclust, uclust, slidesort.
+* Adapt distance function if necessary.
+
+
 ## Week fourteen
 We plotted our metrics against different number of clusters k, we can see that our metrics seems to increase fast at roughly k = #families in the data set.  The silouette remains pretty low, which means that the different clusters are very close to each other, which makes clustering hard in general.
 We looked at clustering bacteria, plants, and viruses.  Viruses and bacteria clustered decent but far from perfect.  Plant genomes seems to be too long for us to handle, each chromosome 7-50 millions bps.  We have not succeeded in creating models of sequences that long yet.
