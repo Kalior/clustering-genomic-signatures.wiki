@@ -1,4 +1,12 @@
 # Notes from meetings
+## 2018-05-02. Present: Alexander, Joel, and Erik
+* Brewer palette for selecting colors for the visualisations.
+* Produce a table with the x largest clusters with the #families and #hosts, along with bar charts of of which they are in each row.
+* Metrics: examine all pairs of data points. If both in same class and same cluster, that's good, other permutations give false/true positives/negatives. See Proclust 2002 paper.
+* Can put other plots in the appendix, for things that are semi-interesting or worse.
+* Keep results and discussion two separate sections.
+
+
 ## 2018-04-19. Present: Alexander, Joel, and Erik
 * Report. Send chapters at a time and TOC for feedback on structure.
 * Talked about the examples, how it is difficult to find real data where the intersection is _very_ different from the union.  Changes in high orders always reflect down into lower orders, and states which have different probabilities are more likely to be captured in the trained model.
