@@ -1,5 +1,14 @@
 # Journal
-This page contains a weekly journal, summarising what we have done throughout the weeks.
+This page contains a weekly journal, summarising what we have done throughout the weeks. 
+
+## Week sixteen
+Focused a lot on the report.  Attended writing seminar 2, where we peer-reviewed another group's report.  Agreed with Alexander that a simpler distance function which works better is interesting enough.  Plotted the distance metrics vs the number of parameters to figure out if there is a critical point for the number of parameters.  Produced some more plots with various interesting data.
+
+### For week seventeen
+* Report
+* Metrics: if both in the same class and the same cluster, that's good, other permutations give false/true positives/negatives. See Proclust 2002 paper.
+* Produce a table with the x largest clusters with the #families and #hosts, along with bar charts of which they are in each row.
+* dnaclust, uclust, slidesort.
 
 ## Week fifteen
 We added sequence length to the distance plots, in order to verify that the distance calculations aren't biased towards sequence length.  Implemented a new distance function for VLMCs, published in a paper 2017, which behaves worse than both our distance functions unless a constant is tuned towards only counting the intersection of states, at which point it behaves about as well as our distance function.  Implemented a much faster version of the average-clustering, taking the clustering time down from 90s to 1s for the larger dataset.  Extracted the dendrogram of the average-link clustering, which doesn't exactly match the phylogenetic tree, but most connections are made between data points and clusters which belong to the same family.  
