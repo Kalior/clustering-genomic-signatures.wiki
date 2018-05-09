@@ -1,4 +1,10 @@
 # Notes from meetings
+## 2018-05-09. Present: Alexander, Joel, and Erik
+* What to do about the sequence cluster algorithms.  Look into Vmatch.  If they don't run (because of memory or time), state in the report that we tried, and they don't work for the reason they didn't work.
+* Bad sensitivity isn't as bad as bad specificity.  Bad sensitivity means subdividing classes, which doesn't have to be bad.
+* Report:  Things we find irrelevant or don't work well, move to the appendix.  Introduction, explain more about the biology and include pictures from NIH.  Can also be a bit more dramatic about the opening "Pathogens have endangered life on earth for thousands of years", "Pathogens is the things that kill you if you aint vaccinated". Emerging threats, report from WHO. Plot variability of GC-content or some such.
+* Change to species of the host instead of the class of host species, more specific but also difficult to plot (a lot of different hosts).
+
 ## 2018-05-02. Present: Alexander, Joel, and Erik
 * Brewer palette for selecting colors for the visualisations.
 * Produce a table with the x largest clusters with the #families and #hosts, along with bar charts of of which they are in each row.
