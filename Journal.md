@@ -1,6 +1,12 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks. 
 
+## Week seventeen
+Improved host parsing of viruses.  Implemented sensitivity and specificity for the clustering output.  Created a table with the largest 6 clusters with #families and #hosts.  Investigated alignment based clustering algorithms: dnaclust (segmentation fault), Swarm (unable to allocate enough memory), vsearch (implements uclust, takes 7.5h to run), SlideSort (floating point exception), vmatch (runs with smaller error rates). 
+
+### For week eighteen
+* Report
+
 ## Week sixteen
 Focused a lot on the report.  Attended writing seminar 2, where we peer-reviewed another group's report.  Agreed with Alexander that a simpler distance function which works better is interesting enough.  Plotted the distance metrics vs the number of parameters to figure out if there is a critical point for the number of parameters.  Produced some more plots with various interesting data.
 
