@@ -1,6 +1,12 @@
 # Journal
 This page contains a weekly journal, summarising what we have done throughout the weeks. 
 
+## Week eighteen
+Downloaded an even larger data set, with roughly 3000 additional viruses.  They cluster together fairly well, but we observe the same patterns as in our (now) medium-sized data set, namely that some Adenoviridae and Herpesviridae cluster together rather than the entire Herpesviridae cluster together.
+
+### For week nineteen
+* Report
+
 ## Week seventeen
 Improved host parsing of viruses.  Implemented sensitivity and specificity for the clustering output.  Created a table with the largest 6 clusters with #families and #hosts.  Investigated alignment based clustering algorithms: dnaclust (segmentation fault), Swarm (unable to allocate enough memory), vsearch (implements uclust, takes 7.5h to run), SlideSort (floating point exception), vmatch (runs with smaller error rates). 
 
