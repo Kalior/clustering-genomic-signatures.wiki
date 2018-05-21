@@ -1,4 +1,10 @@
 # Notes from meetings
+## 2018-05-21. Present: Alexander, Martin, Peter, Joel, and Erik
+* Look into neighbour-hood joining, and other phylogenetic correlations http://evolution.genetics.washington.edu/phylip.html 
+* Talked about homology and what to do about it.  Take two parts of sequences and check for homology, if they aren't homologous, compute VLMCs for them and use them as representatives for the entire VLMCs.
+* _Need_ a new implementation of _Pisa_ for analysis of larger DNA sequences.
+* Martin didn't check for homology in the split sequences, so not strictly homology-resistant?
+
 ## 2018-05-09. Present: Alexander, Joel, and Erik
 * What to do about the sequence cluster algorithms.  Look into Vmatch.  If they don't run (because of memory or time), state in the report that we tried, and they don't work for the reason they didn't work.
 * Bad sensitivity isn't as bad as bad specificity.  Bad sensitivity means subdividing classes, which doesn't have to be bad.
